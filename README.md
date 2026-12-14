@@ -11,7 +11,6 @@ I’m an endpoint and systems professional based in the Des Moines, Iowa area. M
 
 ### Public work
 - [WindowsSysAdminScripts](https://github.com/colten-anderson/WindowsSysAdminScripts): a collection of Windows and Microsoft cloud administration scripts. The repository includes AI-generated material; individual authorship, changes, and validation should be assessed from each script’s documentation.
-- [PatchDayAlert author page](https://patchdayalert.com/authors/colten-anderson/): technical writing on patching, endpoint administration, and IT operations.
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/colten-anderson)
